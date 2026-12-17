@@ -1,0 +1,132 @@
+{
+  "version": 3,
+  "goal_card": "Summary of actual startup goal; not a live typing recording",
+  "phone_time_equals_screen_time_plus_s": 92.31598019599915,
+  "segments": [
+    {
+      "kind": "focus",
+      "label": "前进一段",
+      "screen_in_s": 6.1,
+      "screen_out_s": 7.9,
+      "speed": 1
+    },
+    {
+      "kind": "nav",
+      "label": "导航到桌前",
+      "screen_in_s": 7.9,
+      "screen_out_s": 22.9,
+      "speed": 4
+    },
+    {
+      "kind": "focus",
+      "label": "确认停靠",
+      "screen_in_s": 22.9,
+      "screen_out_s": 24.0,
+      "speed": 1
+    },
+    {
+      "kind": "focus",
+      "label": "抓杯并提起",
+      "screen_in_s": 24.0,
+      "screen_out_s": 26.1,
+      "speed": 1
+    },
+    {
+      "kind": "motion",
+      "label": "扶杯 · 接近与抓取",
+      "screen_in_s": 98,
+      "screen_out_s": 183,
+      "speed": 5
+    },
+    {
+      "kind": "focus",
+      "label": "扶正放稳并收左臂",
+      "screen_in_s": 183.8,
+      "screen_out_s": 186.1,
+      "speed": 1
+    },
+    {
+      "kind": "motion",
+      "label": "扶杯 · 转正",
+      "screen_in_s": 188,
+      "screen_out_s": 214.5,
+      "speed": 5
+    },
+    {
+      "kind": "motion",
+      "label": "扶杯 · 落稳与撤手",
+      "screen_in_s": 219,
+      "screen_out_s": 270,
+      "speed": 5
+    },
+    {
+      "kind": "focus",
+      "label": "抓球并提起",
+      "screen_in_s": 271.8,
+      "screen_out_s": 274.0,
+      "speed": 1
+    },
+    {
+      "kind": "motion",
+      "label": "抓取红球",
+      "screen_in_s": 311,
+      "screen_out_s": 388,
+      "speed": 5
+    },
+    {
+      "kind": "focus",
+      "label": "持球移至杯口",
+      "screen_in_s": 388.1,
+      "screen_out_s": 390.4,
+      "speed": 1
+    },
+    {
+      "kind": "motion",
+      "label": "移至杯口",
+      "screen_in_s": 392,
+      "screen_out_s": 400,
+      "speed": 4
+    },
+    {
+      "kind": "focus",
+      "label": "放球前拍照并校正",
+      "screen_in_s": 400.8,
+      "screen_out_s": 403.0,
+      "speed": 1
+    },
+    {
+      "kind": "motion",
+      "label": "松手前视觉校正",
+      "screen_in_s": 425,
+      "screen_out_s": 435.5,
+      "speed": 4
+    },
+    {
+      "kind": "focus",
+      "label": "松球并收右臂",
+      "screen_in_s": 446.9,
+      "screen_out_s": 449.3,
+      "speed": 1
+    },
+    {
+      "kind": "motion",
+      "label": "放球 · 上抬后收臂",
+      "screen_in_s": 452,
+      "screen_out_s": 481.5,
+      "speed": 5
+    },
+    {
+      "kind": "motion",
+      "label": "任务完成",
+      "screen_in_s": 481.5,
+      "screen_out_s": 483,
+      "speed": 1
+    }
+  ],
+  "duration_s": 88.57499999999996,
+  "native_ui": "Original recorded pointer and buttons, enlarged with slight gamma enhancement; no synthetic clicks. Camera/log presentation retained between choices.",
+  "ending": {
+    "result_still_s": 2,
+    "logos_s": 3
+  }
+}

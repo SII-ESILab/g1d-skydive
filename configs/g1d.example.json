@@ -1,0 +1,8 @@
+{
+  "backend_url": "http://127.0.0.1:8016",
+  "cameras": {
+    "head": "http://127.0.0.1:8016/stream/left.mjpg",
+    "left": "http://127.0.0.1:8016/stream/wrist_left.mjpg",
+    "right": "http://127.0.0.1:8016/stream/wrist_right.mjpg"
+  }
+}

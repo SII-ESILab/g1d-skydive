@@ -1,0 +1,15 @@
+{
+  "attempt": "full_task_022",
+  "task_execution_wall_s": 476.16954159736633,
+  "ball_pick_attempts": 1,
+  "pre_release_corrections": 1,
+  "root_motion_interventions": 0,
+  "model_latency_s": null,
+  "tokens": null,
+  "physical_success": true,
+  "agent_final_verdict": "failure / uncertain final visual confirmation",
+  "operator_full_resolution_review": "success",
+  "trials_in_this_summary": 1,
+  "success_rate": null,
+  "notes": "Single successful physical run. Not an aggregate benchmark; preparations and earlier failed trials excluded from this timing."
+}

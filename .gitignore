@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+configs/local*.json
+runs/
+*.token
+*_private*
+
+# Laboratory algorithms remain local; do not distribute.
+adapters/
+planners/
+private_source_backup*/
